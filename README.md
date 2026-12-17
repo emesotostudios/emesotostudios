@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm emesoto 👋
 
-<!--
-**emesotostudios/emesotostudios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent developer. I design and build mobile apps and websites end to end.
 
-Here are some ideas to get you started:
+### What I've built
+- 🎉 **[Jaleo Party](https://emesoto.es/en/projects/jaleo-party/)**: 60+ party & couple games for one phone. 10,000+ downloads (iOS & Android).
+- 🌙 **[myDreams](https://emesoto.es/en/projects/mydreams/)**: dream journal with AI readings and dream matching.
+- 🎸 **[myLyrics](https://emesoto.es/en/projects/mylyrics/)**: songbook with chords, rhymes, stage mode and tuner.
+- 🖐️ **[mySynt](https://emesoto.es/en/projects/mysynt/)**: play music in the air with your hands and your camera.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+React · TypeScript · Vite · Tailwind · Supabase · Firebase · Capacitor · WebGL · MediaPipe · Web Audio
+
+### Contact
+🌐 [emesoto.es](https://emesoto.es/) · ✉️ emesoto.studios@gmail.com
